@@ -1,0 +1,29 @@
+we make api in case of ai and ml models to deploy them in front of world
+analogy - 
+customer in restraunt - client (it sends req to waiter)
+menu on table - rules and protcols
+waiter - api 
+chef - server (provide product source)
+the plate and the way he garnished the plate -- data format
+
+
+need for an api
+basically in earlier times we used to use to make apps with monolithic architecture(frontend + backend as single software)
+but that had a problem 1. other external softwares cant use the database of that app (ie directly db or backend) since it has
+security and regulation issue .
+     SO WE USE DECOUPLES ARCHITECHTURE WHERE (DB/MODEL , BACKEND AND API IS IN ONE PLACE WHERE BACKEND IS A SEP SOFTWARE FROM FRONTEND AND THEY 
+     TALK USING THE API)
+ EX- SO WE MADE API SO THAT APPS LIKE ZOMATO , SWIGGY , BLINKIT , RAPIDO CAN FETCH MAP DATA FOR GMAPS USING API SINCE THEN API APPROACHES BACKEND 
+ AND BACKEND CAN COLLECT MEANINGFULL RESOURCE AND HAND IT BACK TO API IN JSON FORMAT.
+2.if we make our app for multiple platforms and if we make monolithic then we have to make separate backend and db for each
+platform and they cant update each other automatically. 
+ EX - SO WE MADE API SO THAT A SINGLE BACKEND AND SINGLE DB REST AT A SERVER AND 
+APPS OF ALL PLATFORM ACCESS THEM WITH AN API. 
+ EX - A POST MADE ON INSTAGRAM ANDROID CAN BE SEEN IN WEB VERSION .
+ 
+
+IN ML API ARE USEFUL TO DEPLOY OUR MODELS ON WEB FOR THE SAME ,
+SINCE WE CANT GIVE EXTERNAL USERS ACCESS OF OUR MODEL WHICH IS ANALOGOUS TO DB IN CASE OF WEBSITES FOR THE SAME REASON SO WE MAKE API SO IT CAN
+TALK TO BACKEND AND BACKEND ASK MODEL TO PRODUCE DESIRED RESULTS
+
+
